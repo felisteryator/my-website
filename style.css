@@ -1,0 +1,232 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+    height: 100%;
+}
+
+/* ---------- Header ---------- */
+header{
+    background-color: rgb(179, 109, 101);
+}
+
+.nav-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
+
+.site-name{
+    margin: 0;
+    font-size: 32px;
+    color: rgb(251, 252, 253);
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+}
+
+.nav-links a{
+    display: block;
+    padding: 8px 14px;
+    color: rgb(237, 245, 245);
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    color: rgb(180, 228, 234);
+}
+
+/* ---------- Hero ---------- */
+.hero{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.hero-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-text{
+    flex: 1;
+}
+
+.hero-text h2{
+    margin: 0 0 16px;
+    font-size: 44px;
+    text-align: left;
+    color: rgb(70, 29, 5);
+}
+
+.highlight{
+    color: cadetblue;
+}
+
+.hero-text h3{
+    margin: 0 0 20px;
+    font-size: 26px;
+    text-align: left;
+}
+
+.hero-text p{
+    margin: 0 0 28px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgb(59, 90, 5);
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 16px;
+}
+
+.btn{
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary{
+    background-color: rgb(190, 96, 96);
+    
+    color: beige;
+}
+
+.btn-primary:hover{
+    background-color: rgb(111, 57, 57);
+}
+
+.btn-outline{
+    border: 1px solid rgb(190, 96, 96);
+    color: rgb(190, 96, 96);
+}
+
+.btn-outline:hover{
+    background-color: rgba(190, 96, 96, 0.15);
+}
+
+.hero-image{
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.hero-image img{
+    display: block;
+    width: 360px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ---------- Footer ---------- */
+#footer{
+    text-align: center;
+    padding: 16px;
+    background-color: rgb(173, 86, 86);
+}
+
+.skills{
+    list-style-type: none;
+    justify-content: center;
+    gap: 20px;
+    display: flex;
+}
+
+.skills li{
+    background-color: rgb(173, 86, 86);
+    color: rgb(253, 253, 241);
+    padding: 10px;
+    border-radius: 8px;
+    justify-content: space-around;
+
+}
+
+
+.contact-info{
+    background-color: rgb(245, 235, 235);
+    margin: 1rem auto;
+    width: 500px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 1rem;
+
+}
+.contact-info h3{
+    font-size: 25px;
+    color: rgb(3, 62, 3);
+    background-color: rgb(205, 207, 209);
+    border-radius: 14px;
+    padding: 8px;
+}
+
+form{
+    background-color: rgb(245, 235, 235);
+    max-width: 450px;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid rgb(178, 94, 94);
+    box-shadow: 0 4px 16px rgba(44, 239, 27, 0.08);
+    margin: 2rem auto;
+   
+}
+.input-group{
+    margin-bottom: 1.25rem;
+}
+form>*{
+    margin: 10px;
+}
+form label{
+    display: inline-block;
+    width: 100px;
+    margin-bottom: 0.35rem;
+    font-size: 18px;
+    font-weight: 600;
+}
+form input, textarea{
+    background-color:rgb(247, 249, 251);
+    padding: 10px;
+    width: 100%;
+    border: 1px rgb(144, 211, 174) solid;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+}
+input:focus, textarea:focus{
+    outline: none;
+    border: 1px solid rgb(144, 54, 54);
+}
+
+button{
+    background-color: rgb(190, 96, 96);
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: beige;
+}
+button:hover{
+    background-color: rgb(111, 57, 57);
+
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+}

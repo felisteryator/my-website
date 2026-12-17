@@ -1,0 +1,166 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: rgb(251, 249, 249);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    color: rgb(251, 252, 253);
+    font-size: 60px;
+
+}
+h2{
+
+    color:rgb(70, 29, 5);
+    font-size: 40px;
+    text-align: center;
+}
+p{
+    color: rgb(59, 90, 5);
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(179, 109, 101);
+    padding: 0 30px;
+}
+
+.nav-links{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+    padding: 14px 16px;
+    gap: 30px;
+
+}
+
+.nav-links a{
+    display: block;
+    gap: 50px;
+    padding: 14px 16px;
+    color: rgb(237, 245, 245);
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color:rgb(180, 228, 234);
+}
+
+figure{
+    text-align: center;
+}
+figure img{
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
+figcaption{
+    margin-top: 10px;
+    color:rgb(121, 28, 4);
+    font-size: 20px;
+}
+
+#footer{
+    text-align: center;
+    background-color: rgb(173, 86, 86);
+    padding: 10px 12px;
+}
+
+.contact-info{
+    background-color: rgb(245, 235, 235);
+    margin: 1rem auto;
+    width: 500px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 1rem;
+
+}
+.contact-info h3{
+    font-size: 25px;
+    color: rgb(3, 62, 3);
+    background-color: rgb(205, 207, 209);
+    border-radius: 14px;
+    padding: 8px;
+}
+
+form{
+    background-color: rgb(245, 235, 235);
+    max-width: 450px;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid rgb(178, 94, 94);
+    box-shadow: 0 4px 16px rgba(44, 239, 27, 0.08);
+    margin: 2rem auto;
+}
+.input-group{
+    margin-bottom: 1.25rem;
+}
+form>*{
+    margin: 10px;
+}
+form label{
+    display: inline-block;
+    width: 100px;
+    margin-bottom: 0.35rem;
+    font-size: 18px;
+    font-weight: 600;
+}
+form input, textarea{
+    background-color:rgb(247, 249, 251);
+    padding: 10px;
+    width: 100%;
+    border: 1px rgb(144, 211, 174) solid;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+}
+input:focus, textarea:focus{
+    outline: none;
+    border: 1px solid rgb(144, 54, 54);
+}
+
+button{
+    background-color: rgb(190, 96, 96);
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: beige;
+}
+button:hover{
+    background-color: rgb(111, 57, 57);
+
+}
+
+.intro{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.intro-text,
+.intro figure{
+    flex: 1;
+}
+
+.intro-text h2,
+.intro-text h3,
+.intro-text p{
+    text-align: left;
+}
+
+.intro figure{
+    margin: 0;
+}
